@@ -51,7 +51,7 @@ following은 해당 유저가 follow하는 유저를 나열
   - 입력창에 focus 될 경우에는 선의 색이 변합니다.(회색, #DBDBDB → 초록색, #24732f)
 - 버튼을 클릭하면 로그인에 대한 유효성 검사를 진행하며, 이메일 또는 비밀번호가 일치하지 않을 경우에는 경고 문구가 나타납니다. <br>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/54584337/151661184-7b9dd019-d824-4e79-93aa-de72b74f3508.gif"></p>
+![login-min](https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif)
 
 ## 회원가입 - 이승연
 - 입력창에서 포커스를 잃으면 바로 유효성 검사를 합니다.
@@ -65,8 +65,9 @@ following은 해당 유저가 follow하는 유저를 나열
 - 프로필 설정 유효성 검사를 진행하며 모든 입력창에 입력값이 완료해야 버튼이 활성화됩니다.
 - 회원가입 시 토큰이 없어서 다른 페이지에 이용시 문제가 발생되어 유저의 데이터로 서버와 통신에 회원가입과 로그인을 합니다. <br>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661409-72b00709-4200-4002-9bde-e33bbe909f62.gif"><img src="https://user-images.githubusercontent.com/54584337/151661409-72b00709-4200-4002-9bde-e33bbe909f62.gif">
-</div>
+![profile1-min](https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif)
+![join-min](https://user-images.githubusercontent.com/54584337/151661616-ecf6c586-f18b-4a4e-8488-9be6eaad4555.gif)
+
 
 ## 프로필 수정 - 이승연
 - 프로필 설정과 동일하게 유효성 검사가 진행됩니다.
