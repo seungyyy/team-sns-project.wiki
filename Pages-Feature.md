@@ -1,6 +1,9 @@
 
 # ⭐[유순상](#lss)&nbsp;&nbsp;&nbsp; ⭐[이승연](#lsy)&nbsp;&nbsp;&nbsp; ⭐[조혜미](#jhm)
 
+<br>
+<br>
+
 ## <a id="lss">홈피드 - 유순상</a>
 - follow한 친구가 없을 시 검색 버튼 노출
   - 검색 버튼 클릭 시 검색 화면으로 이동
@@ -53,6 +56,8 @@ following은 해당 유저가 follow하는 유저를 나열
 
 ![login-min](https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif)
 
+<br>
+
 ## 회원가입 - 이승연
 - 입력창에서 포커스를 잃으면 바로 유효성 검사를 합니다.
 - 유효하지 않거나 이미 가입 여부, 비밀번호 6자미만 경고 문구가 나타납니다.
@@ -66,26 +71,36 @@ following은 해당 유저가 follow하는 유저를 나열
 - 회원가입 시 토큰이 없어서 다른 페이지에 이용시 문제가 발생되어 유저의 데이터로 서버와 통신에 회원가입과 로그인을 합니다. <br>
 
 ![profile1-min](https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif)
-![join-min](https://user-images.githubusercontent.com/54584337/151661616-ecf6c586-f18b-4a4e-8488-9be6eaad4555.gif)
 
+<br>
 
 ## 프로필 수정 - 이승연
 - 프로필 설정과 동일하게 유효성 검사가 진행됩니다.
 - 유효성 검사가 통과일 경우만 `저장` 버튼이 활성화됩니다.통과하지 않을 경우 경고문구 나타납니다.
 - 계정 ID 중복여부를 확인합니다.(본인 계정은 제외합니다.) 
-- 이미지만 변경시에도 버튼이 활성화됩니다.
+- 이미지만 변경시에도 버튼이 활성화됩니다. <br>
+
+![profilemod-min](https://user-images.githubusercontent.com/54584337/151661701-20836ccf-8cd5-4c7b-b82f-446af947386d.gif)
+
+<br>
 
 ## 검색 - 이승연
 - 유저 이름 검색시 해당 유저가 검색됩니다.
 - 유저 선택시 유저 프로필로 이동합니다.
 - 검색어와 같은 단어에는 초록색 글씨가 표시됩니다.
-- 검색 단어에 맞는 유저가 없을 시에는 화면에 나오지 않습니다.
+- 검색 단어에 맞는 유저가 없을 시에는 화면에 나오지 않습니다. <br>
+
+![search-min](https://user-images.githubusercontent.com/54584337/151661712-8c314947-107d-40a9-8c3d-e340a2fa8119.gif)
+
+<br>
 
 ## 상품 등록 - 이승연
 - 상품 이미지, 상품명, 가격, 판매링크를 입력받을 수 있으며, 모든 입력이 완료되면 저장 버튼이 활성화됩니다.
   - 상품명은 2~15자 이내로 입력 받습니다.
   - 가격은 숫자만 입력됩니다.
-  - 판매링크 유효성 검사를 진행합니다.
+  - 판매링크 유효성 검사를 진행합니다. <br>
+
+![addprod-min](https://user-images.githubusercontent.com/54584337/151661722-62f3c826-db22-4db0-9e3c-3ce3d357b427.gif)
 
 <br>
 <br>
