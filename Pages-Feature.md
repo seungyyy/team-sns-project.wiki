@@ -1,4 +1,4 @@
-Pages Feature
+
 
 ## 홈피드
 - follow한 친구가 없을 시 검색 버튼 노출
