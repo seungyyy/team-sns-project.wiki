@@ -48,6 +48,8 @@ following은 해당 유저가 follow하는 유저를 나열
 
 <br>
 <br>
+<br>
+<br>
 
 ## <a id="lsy">로그인 - 이승연</a>
 - 이메일, 비밀번호가 입력되면 `다음`버튼이 활성화됩니다.
@@ -102,6 +104,8 @@ following은 해당 유저가 follow하는 유저를 나열
 
 <div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661722-62f3c826-db22-4db0-9e3c-3ce3d357b427.gif" alt="addprod.gif"></div>
 
+<br>
+<br>
 <br>
 <br>
 
