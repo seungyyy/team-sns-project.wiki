@@ -48,6 +48,7 @@ following은 해당 유저가 follow하는 유저를 나열
 
 <br>
 <br>
+<hr>
 <br>
 <br>
 
@@ -106,6 +107,7 @@ following은 해당 유저가 follow하는 유저를 나열
 
 <br>
 <br>
+<hr>
 <br>
 <br>
 
