@@ -54,7 +54,7 @@ following은 해당 유저가 follow하는 유저를 나열
   - 입력창에 focus 될 경우에는 선의 색이 변합니다.(회색, #DBDBDB → 초록색, #24732f)
 - 버튼을 클릭하면 로그인에 대한 유효성 검사를 진행하며, 이메일 또는 비밀번호가 일치하지 않을 경우에는 경고 문구가 나타납니다. <br>
 
-![login-min](https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif)
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif" alt="login.gif"></div>
 
 <br>
 
@@ -70,7 +70,7 @@ following은 해당 유저가 follow하는 유저를 나열
 - 프로필 설정 유효성 검사를 진행하며 모든 입력창에 입력값이 완료해야 버튼이 활성화됩니다.
 - 회원가입 시 토큰이 없어서 다른 페이지에 이용시 문제가 발생되어 유저의 데이터로 서버와 통신에 회원가입과 로그인을 합니다. <br>
 
-![profile1-min](https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif)
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif" alt="join1.gif"></div>
 
 <br>
 
@@ -80,7 +80,7 @@ following은 해당 유저가 follow하는 유저를 나열
 - 계정 ID 중복여부를 확인합니다.(본인 계정은 제외합니다.) 
 - 이미지만 변경시에도 버튼이 활성화됩니다. <br>
 
-![profilemod-min](https://user-images.githubusercontent.com/54584337/151661701-20836ccf-8cd5-4c7b-b82f-446af947386d.gif)
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661701-20836ccf-8cd5-4c7b-b82f-446af947386d.gif" alt="profilemod.gif"></div>
 
 <br>
 
@@ -90,7 +90,7 @@ following은 해당 유저가 follow하는 유저를 나열
 - 검색어와 같은 단어에는 초록색 글씨가 표시됩니다.
 - 검색 단어에 맞는 유저가 없을 시에는 화면에 나오지 않습니다. <br>
 
-![search-min](https://user-images.githubusercontent.com/54584337/151661712-8c314947-107d-40a9-8c3d-e340a2fa8119.gif)
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661712-8c314947-107d-40a9-8c3d-e340a2fa8119.gif" alt="search.gif"></div>
 
 <br>
 
@@ -100,7 +100,7 @@ following은 해당 유저가 follow하는 유저를 나열
   - 가격은 숫자만 입력됩니다.
   - 판매링크 유효성 검사를 진행합니다. <br>
 
-![addprod-min](https://user-images.githubusercontent.com/54584337/151661722-62f3c826-db22-4db0-9e3c-3ce3d357b427.gif)
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661722-62f3c826-db22-4db0-9e3c-3ce3d357b427.gif" alt="addprod.gif"></div>
 
 <br>
 <br>
