@@ -73,7 +73,7 @@ following은 해당 유저가 follow하는 유저를 나열
 - 프로필 설정 유효성 검사를 진행하며 모든 입력창에 입력값이 완료해야 버튼이 활성화됩니다.
 - 회원가입 시 토큰이 없어서 다른 페이지에 이용시 문제가 발생되어 유저의 데이터로 서버와 통신에 회원가입과 로그인을 합니다. <br>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif" alt="join1.gif"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661472-44b7f03b-56b6-4751-be4f-5548d8c9ed59.gif" alt="join1.gif"><img src="https://user-images.githubusercontent.com/54584337/151692679-5ab796b1-5bfb-403d-be4e-509ec2e90516.gif" alt="join2.gif"></div>
 
 <br>
 
