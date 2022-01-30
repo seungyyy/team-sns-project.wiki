@@ -57,7 +57,7 @@ following은 해당 유저가 follow하는 유저를 나열
   - 입력창에 focus 될 경우에는 선의 색이 변합니다.(회색, #DBDBDB → 초록색, #24732f)
 - 버튼을 클릭하면 로그인에 대한 유효성 검사를 진행하며, 이메일 또는 비밀번호가 일치하지 않을 경우에는 경고 문구가 나타납니다. <br>
 
-<div align="center"><img src="https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif" alt="login.gif"></div>
+<div><img src="https://user-images.githubusercontent.com/54584337/151661566-5963f979-6bf2-4bea-afce-41b649c2faf2.gif" alt="login.gif"></div>
 
 <br>
 
