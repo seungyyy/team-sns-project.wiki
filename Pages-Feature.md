@@ -133,17 +133,16 @@ following은 해당 유저가 follow하는 유저를 나열
 - 글이 입력되거나 이미지가 입력되면 업로드 버튼이 활성화 됩니다.
 - 이미지는 최대 3개까지 업로드 할 수 있습니다.
   - 선택한 이미지는 미리보기로 볼 수 있고, x버튼을 눌러 지울 수 있습니다.
-### 게시글 수정
-- 자신의 게시글의 경우에는 게시글을 수정할 수 있습니다.
-  - 텍스트가 변경되거나, 이미지가 변경되면 업로드 버튼이 활성화 됩니다.
-  - 업로드 버튼을 누르면 기존의 게시글이 수정되어 올라갑니다.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/92564768/154475907-c7dbc5ae-72f0-4be2-b8cc-07b0009e6586.gif"><img src="https://user-images.githubusercontent.com/92564768/154478211-0821c3c2-18a6-4485-9dc9-ca46dfd5626f.gif"></div>
 
 <br>
 
+### 게시글 수정
+- 자신의 게시글의 경우에는 게시글을 수정할 수 있습니다.
+  - 텍스트가 변경되거나, 이미지가 변경되면 업로드 버튼이 활성화 됩니다.
+  - 업로드 버튼을 누르면 기존의 게시글이 수정되어 올라갑니다.
 <div align="center"><img src="https://user-images.githubusercontent.com/92564768/154478222-5373de35-23cc-4722-8630-98bd76cb1fcc.gif"></div>
-
 
 
 <br><br>
