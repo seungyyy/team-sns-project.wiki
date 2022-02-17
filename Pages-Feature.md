@@ -138,7 +138,13 @@ following은 해당 유저가 follow하는 유저를 나열
   - 텍스트가 변경되거나, 이미지가 변경되면 업로드 버튼이 활성화 됩니다.
   - 업로드 버튼을 누르면 기존의 게시글이 수정되어 올라갑니다.
 
-<div align="center"><img src="https://johyemi.github.io/githubPractice-1/upload1.gif" alt="upload.gif"></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/92564768/154475907-c7dbc5ae-72f0-4be2-b8cc-07b0009e6586.gif"><img src="https://user-images.githubusercontent.com/92564768/154478211-0821c3c2-18a6-4485-9dc9-ca46dfd5626f.gif"></div>
+
+<br>
+
+<div align="center"><img src="https://user-images.githubusercontent.com/92564768/154478222-5373de35-23cc-4722-8630-98bd76cb1fcc.gif"></div>
+
+
 
 <br><br>
 
