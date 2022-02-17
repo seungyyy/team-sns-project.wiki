@@ -122,7 +122,10 @@ following은 해당 유저가 follow하는 유저를 나열
 - 댓글 입력하기에 글을 쓰면 전송 버튼이 활성화됩니다.
 - 댓글을 전송하면 댓글이 올라가고 페이지에 바로 반영이 됩니다.
 
-<br>
+
+<div align="center"><img src="https://user-images.githubusercontent.com/92564768/154455655-d8e02e32-1a79-48aa-8a92-a91489e7f437.gif" alt="postdetail.gif"></div>
+
+<br><br>
 
 ## 게시글 업로드 & 수정 - 조혜미
 ### 게시글 업로드
@@ -135,7 +138,8 @@ following은 해당 유저가 follow하는 유저를 나열
   - 텍스트가 변경되거나, 이미지가 변경되면 업로드 버튼이 활성화 됩니다.
   - 업로드 버튼을 누르면 기존의 게시글이 수정되어 올라갑니다.
 
-<br>
+
+<br><br>
 
 ## 채팅목록, 채팅방 - 조혜미
 *채팅 부분은 API가 제공되지 않아, 마크업 위주의 구현입니다.*
@@ -143,3 +147,5 @@ following은 해당 유저가 follow하는 유저를 나열
   - 채팅방 나가기를 누르면 채팅목록으로 되돌아옵니다.
 - 채팅 입력창에 포커스 되면 입력창을 표시해주는 선이 나타납니다.
 - 전송 버튼을 누르면 작성한 글이 채팅화면에 나타납니다.
+<div align="center"><img src="https://user-images.githubusercontent.com/92564768/154455619-38bf9fb8-c9e2-4827-a7b0-ebd560e0a199.gif" alt="chat.gif"></div>
+
