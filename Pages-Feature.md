@@ -138,6 +138,7 @@ following은 해당 유저가 follow하는 유저를 나열
   - 텍스트가 변경되거나, 이미지가 변경되면 업로드 버튼이 활성화 됩니다.
   - 업로드 버튼을 누르면 기존의 게시글이 수정되어 올라갑니다.
 
+<div align="center"><img src="https://johyemi.github.io/githubPractice-1/upload1.gif" alt="upload.gif"></div>
 
 <br><br>
 
